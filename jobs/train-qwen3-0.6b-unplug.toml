@@ -1,0 +1,11 @@
+# Phase 4: unplug a machine mid-run. Small eval, as for the Phase 3 chain check.
+model = "Qwen/Qwen3-0.6B"
+seq_len = 256
+batch = 8
+data = "yahma/alpaca-cleaned"
+template = "### Instruction:\n{instruction}\n{input}\n### Response:\n{output}"
+train_examples = 2400
+eval_examples = 32
+max_steps = 20
+wire = "fp8"
+out = "adapters/p4-unplug"

@@ -1,0 +1,3 @@
+model = "Qwen/Qwen3-4B"
+seq_len = 1024
+batch = 1

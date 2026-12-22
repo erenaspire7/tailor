@@ -1,0 +1,11 @@
+# Phase 3 chain check: small eval, since in a chain every batch crosses this machine's upload once per machine.
+model = "Qwen/Qwen3-0.6B"
+seq_len = 256
+batch = 8
+data = "yahma/alpaca-cleaned"
+template = "### Instruction:\n{instruction}\n{input}\n### Response:\n{output}"
+train_examples = 2400
+eval_examples = 32
+max_steps = 20
+wire = "fp8"
+out = "adapters/p3-cloud3"

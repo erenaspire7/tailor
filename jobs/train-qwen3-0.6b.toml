@@ -1,0 +1,9 @@
+# A short shakedown run: 20 steps of Alpaca-style instruction tuning.
+model = "Qwen/Qwen3-0.6B"
+seq_len = 256
+batch = 8
+data = "yahma/alpaca-cleaned"
+template = "### Instruction:\n{instruction}\n{input}\n### Response:\n{output}"
+eval_examples = 16
+max_steps = 20
+out = "adapters/qwen3-0.6b-shakedown"

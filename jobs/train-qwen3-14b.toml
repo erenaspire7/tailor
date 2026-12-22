@@ -1,0 +1,10 @@
+# The Phase 1 proof: a model that fits on neither this Mac (19 GB for the GPU)
+# nor an L4 (24 GB) alone. Weights alone are about 29.5 GB in bfloat16.
+model = "Qwen/Qwen3-14B"
+seq_len = 512
+batch = 2
+data = "yahma/alpaca-cleaned"
+template = "### Instruction:\n{instruction}\n{input}\n### Response:\n{output}"
+eval_examples = 16
+max_steps = 40
+out = "adapters/qwen3-14b-proof"

@@ -1,0 +1,9 @@
+# Phase 2 comparison: the split test's setup (2,400 examples, batch 8, 256 tokens, 300 steps).
+model = "Qwen/Qwen3-0.6B"
+seq_len = 256
+batch = 8
+data = "yahma/alpaca-cleaned"
+template = "### Instruction:\n{instruction}\n{input}\n### Response:\n{output}"
+train_examples = 2400
+eval_examples = 300
+max_steps = 30
